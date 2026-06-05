@@ -1,0 +1,59 @@
+---
+// TODO: reemplazar con testimonios reales cuando los tengas
+const testimonials = [
+  {
+    quote: "Transformó por completo nuestra visión. El resultado superó todo lo que imaginamos. Cada rincón de la casa refleja quiénes somos.",
+    name: "María & Carlos",
+    project: "Casa en La Molina",
+  },
+  {
+    quote: "Un profesional que escucha de verdad. Nos guió en cada etapa con criterio, creatividad y una claridad que nos dio mucha tranquilidad.",
+    name: "Andrés Vega",
+    project: "Loft en Miraflores",
+  },
+  {
+    quote: "Queríamos una casa de playa que sintiera nuestra. Lo logró con creces. El diseño, la luz, los materiales… todo tiene sentido y armonía.",
+    name: "Familia Ríos",
+    project: "Casa Playa Norte",
+  },
+];
+---
+
+<section id="testimonios" class="py-28 md:py-36 px-8 md:px-16 bg-[#f7f5f2]">
+  <div class="max-w-7xl mx-auto">
+
+    <!-- Header -->
+    <div class="mb-16">
+      <p class="text-[#b5956b] text-xs tracking-[0.4em] uppercase mb-4">Clientes</p>
+      <h2
+        class="text-[#0d0d0d] leading-tight"
+        style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.5rem, 5vw, 4rem);"
+      >
+        Lo que dicen
+        <em class="italic font-light"> quienes confían.</em>
+      </h2>
+    </div>
+
+    <!-- Testimonials grid -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-0 border-t border-[#0d0d0d]/10">
+      {testimonials.map((t) => (
+        <div class="border-b md:border-b-0 md:border-r border-[#0d0d0d]/10 last:border-r-0 py-10 md:pr-10 md:pl-0 first:pl-0 [&:not(:first-child)]:md:pl-10">
+          <!-- Comillas -->
+          <div class="text-[#b5956b]/30 mb-6" style="font-family: 'Cormorant Garamond', serif; font-size: 5rem; line-height: 1;">
+            "
+          </div>
+          <p class="text-[#0d0d0d] text-base md:text-lg font-light leading-relaxed mb-8" style="font-family: 'Cormorant Garamond', serif;">
+            {t.quote}
+          </p>
+          <div>
+            <p class="text-[#0d0d0d] text-sm font-medium">{t.name}</p>
+            <p class="text-[#b5956b] text-xs tracking-wider mt-1">{t.project}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <p class="text-center text-[#6b6b6b]/50 text-xs tracking-wider mt-8">* Testimonios de referencia. Los reales próximamente.</p>
+
+  </div>
+</section>

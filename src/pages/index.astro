@@ -1,0 +1,29 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import Projects from '../components/Projects.astro';
+import Services from '../components/Services.astro';
+import Experience from '../components/Experience.astro';
+import About from '../components/About.astro';
+import Testimonials from '../components/Testimonials.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Arquitecto | Diseño y Construcción — Lima, Perú"
+  description="Portafolio de arquitectura contemporánea. Diseño residencial personalizado en Lima, Perú. Proyectos con identidad, conexión con el paisaje y atención al detalle."
+>
+  <Navbar />
+  <main>
+    <Hero />
+    <Projects />
+    <Services />
+    <Experience />
+    <About />
+    <Testimonials />
+    <Contact />
+  </main>
+  <Footer />
+</Layout>

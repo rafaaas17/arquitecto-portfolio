@@ -1,0 +1,68 @@
+---
+const WA_LINK = "https://wa.me/51934864922?text=Hola%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20agendar%20una%20consulta.";
+---
+
+<section
+  id="inicio"
+  class="relative h-screen flex items-center justify-center overflow-hidden"
+>
+  <!-- Imagen de fondo -->
+  <img
+    src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=85&auto=format&fit=crop"
+    alt="Arquitectura contemporánea"
+    class="absolute inset-0 w-full h-full object-cover object-center"
+  />
+
+  <!-- Overlay degradado -->
+  <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-black/70"></div>
+
+  <!-- Línea decorativa izquierda -->
+  <div class="absolute left-8 md:left-16 top-1/2 -translate-y-1/2 w-px h-32 bg-white/20 hidden md:block"></div>
+
+  <!-- Contenido -->
+  <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+    <!-- Label superior -->
+    <p class="text-white/60 text-xs tracking-[0.4em] uppercase mb-8">
+      Arquitectura · Lima, Perú
+    </p>
+
+    <!-- Título principal -->
+    <h1
+      class="text-white mb-8 leading-none"
+      style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(3rem, 8vw, 7rem);"
+    >
+      Espacios que cuentan
+      <em class="block italic font-light">tu historia.</em>
+    </h1>
+
+    <!-- Subtítulo -->
+    <p class="text-white/70 text-sm md:text-base font-light leading-relaxed max-w-xl mx-auto mb-12 tracking-wide">
+      Diseño arquitectónico contemporáneo con identidad propia.<br />
+      Cada proyecto, una experiencia única de habitar.
+    </p>
+
+    <!-- CTAs -->
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a
+        href={WA_LINK}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="bg-[#b5956b] hover:bg-[#a0845c] text-white text-xs tracking-[0.25em] uppercase px-10 py-4 transition-colors duration-300"
+      >
+        Agenda una sesión
+      </a>
+      <a
+        href="#proyectos"
+        class="border border-white/40 text-white/80 hover:border-white hover:text-white text-xs tracking-[0.25em] uppercase px-10 py-4 transition-all duration-300"
+      >
+        Ver proyectos
+      </a>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-white/40">
+    <span class="text-xs tracking-[0.3em] uppercase">Scroll</span>
+    <div class="w-px h-10 bg-white/20 animate-pulse"></div>
+  </div>
+</section>

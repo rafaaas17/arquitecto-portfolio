@@ -1,0 +1,53 @@
+---
+const year = new Date().getFullYear();
+const INSTAGRAM_URL = "https://instagram.com/tuusuario"; // TODO: cambiar
+---
+
+<footer class="bg-[#0d0d0d] border-t border-white/10 px-8 md:px-16 py-10">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
+
+    <!-- Logo / Iniciales -->
+    <a
+      href="#inicio"
+      class="text-white text-lg tracking-[0.4em] font-light"
+      style="font-family: 'Cormorant Garamond', serif;"
+    >
+      SA
+    </a>
+
+    <!-- Links -->
+    <div class="flex items-center gap-8">
+      {[
+        { label: "Proyectos", href: "#proyectos" },
+        { label: "Servicios", href: "#servicios" },
+        { label: "Contacto", href: "#contacto" },
+      ].map(item => (
+        <a
+          href={item.href}
+          class="text-white/40 hover:text-white/80 text-xs tracking-[0.2em] uppercase transition-colors duration-300"
+        >
+          {item.label}
+        </a>
+      ))}
+    </div>
+
+    <!-- Instagram + copyright -->
+    <div class="flex items-center gap-6">
+      <a
+        href={INSTAGRAM_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="text-white/40 hover:text-white/80 transition-colors"
+        aria-label="Instagram"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="w-5 h-5">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+      </a>
+      <span class="text-white/20 text-xs">© {year}</span>
+    </div>
+
+  </div>
+</footer>

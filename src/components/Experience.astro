@@ -1,0 +1,93 @@
+---
+const milestones = [
+  {
+    year: "2012",
+    title: "Universidad Peruana de Ciencias Aplicadas",
+    description: "Egreso de la carrera de Arquitectura, con enfoque en diseño residencial contemporáneo y sostenibilidad.",
+  },
+  {
+    year: "2022",
+    title: "Ingreso al equipo de Martín Dulanto Arquitecto",
+    description: "Se une al estudio considerado #1 de los mejores estudios de arquitectura del Perú (Architizer). Participa en proyectos residenciales de alto nivel en Lima y el interior del país.",
+  },
+  {
+    year: "2023",
+    title: "Forbes Perú — Los 50 más creativos",
+    description: "El estudio Martín Dulanto Arquitecto, del que forma parte activa, es reconocido por Forbes Perú entre las 50 personas más creativas del país.",
+  },
+  {
+    year: "2024",
+    title: "Proyectos independientes",
+    description: "Inicia su camino como arquitecto independiente, ofreciendo diseño personalizado con la misma exigencia y sensibilidad adquirida en los mejores estudios.",
+  },
+];
+---
+
+<section id="experiencia" class="py-28 md:py-36 px-8 md:px-16 bg-[#0d0d0d]">
+  <div class="max-w-7xl mx-auto">
+
+    <!-- Header -->
+    <div class="mb-16 md:mb-20">
+      <p class="text-[#b5956b] text-xs tracking-[0.4em] uppercase mb-4">Trayectoria</p>
+      <h2
+        class="text-white leading-tight"
+        style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.5rem, 5vw, 4rem);"
+      >
+        Experiencia &amp;
+        <em class="italic font-light"> formación</em>
+      </h2>
+    </div>
+
+    <!-- Estudio destacado -->
+    <div class="bg-white/5 border border-white/10 p-8 md:p-10 mb-12 md:mb-16">
+      <div class="flex flex-col md:flex-row md:items-center gap-6">
+        <div class="shrink-0">
+          <p class="text-[#b5956b] text-xs tracking-[0.3em] uppercase mb-1">Actualmente</p>
+          <p class="text-white text-xl md:text-2xl font-light" style="font-family: 'Cormorant Garamond', serif;">
+            Martín Dulanto Arquitecto
+          </p>
+        </div>
+        <div class="hidden md:block w-px h-16 bg-white/10 mx-4"></div>
+        <div>
+          <p class="text-white/60 text-sm font-light leading-relaxed">
+            Estudio líder en arquitectura residencial contemporánea en Lima, Perú. Reconocido por
+            <span class="text-[#b5956b]">Architizer como el #1 de los mejores estudios del país</span> y
+            seleccionado por <span class="text-[#b5956b]">Forbes Perú 2023</span> entre los 50 más creativos.
+            Más de 100 proyectos construidos con identidad y calidad excepcional.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="space-y-0">
+      {milestones.map((item, index) => (
+        <div class="flex gap-8 md:gap-12 group">
+          <!-- Año + línea -->
+          <div class="flex flex-col items-center">
+            <span
+              class="text-[#b5956b] text-sm font-light tracking-wider shrink-0 w-12 text-right"
+              style="font-family: 'Cormorant Garamond', serif;"
+            >
+              {item.year}
+            </span>
+            {index < milestones.length - 1 && (
+              <div class="w-px flex-1 bg-white/10 mt-2 mb-0 min-h-[3rem]"></div>
+            )}
+          </div>
+
+          <!-- Contenido -->
+          <div class="pb-10">
+            <h3 class="text-white text-lg md:text-xl font-light mb-2 group-hover:text-[#b5956b] transition-colors duration-300" style="font-family: 'Cormorant Garamond', serif;">
+              {item.title}
+            </h3>
+            <p class="text-white/50 text-sm font-light leading-relaxed">
+              {item.description}
+            </p>
+          </div>
+        </div>
+      ))}
+    </div>
+
+  </div>
+</section>

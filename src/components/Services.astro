@@ -1,0 +1,78 @@
+---
+const services = [
+  {
+    number: "01",
+    title: "Anteproyecto",
+    description: "Definimos juntos la visión del espacio. Planos conceptuales, volumetrías y renders iniciales que capturan la esencia de tu proyecto antes de comenzar.",
+  },
+  {
+    number: "02",
+    title: "Proyecto Arquitectónico",
+    description: "Desarrollo completo del diseño: plantas, cortes, elevaciones, detalles constructivos y especificaciones técnicas listas para construir.",
+  },
+  {
+    number: "03",
+    title: "Dirección de Obra",
+    description: "Supervisión integral del proceso constructivo, asegurando que cada detalle del diseño se ejecute con la calidad y fidelidad que el proyecto merece.",
+  },
+  {
+    number: "04",
+    title: "Diseño de Interiores",
+    description: "Selección de materiales, acabados, mobiliario e iluminación para crear ambientes con carácter propio, coherentes con la arquitectura del espacio.",
+  },
+];
+---
+
+<section id="servicios" class="py-28 md:py-36 px-8 md:px-16 bg-[#f7f5f2]">
+  <div class="max-w-7xl mx-auto">
+
+    <!-- Header -->
+    <div class="mb-16 md:mb-20">
+      <p class="text-[#b5956b] text-xs tracking-[0.4em] uppercase mb-4">Qué ofrezco</p>
+      <h2
+        class="text-[#0d0d0d] leading-tight"
+        style="font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.5rem, 5vw, 4rem);"
+      >
+        Servicios
+      </h2>
+    </div>
+
+    <!-- Lista de servicios -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-0">
+      {services.map((service) => (
+        <div class="group border-t border-[#0d0d0d]/10 py-10 pr-0 md:pr-16 hover:border-[#b5956b] transition-colors duration-300 cursor-default">
+          <div class="flex gap-6 items-start">
+            <span class="text-[#b5956b]/50 text-sm tracking-wider mt-1 font-light shrink-0">{service.number}</span>
+            <div>
+              <h3
+                class="text-[#0d0d0d] mb-3 group-hover:text-[#b5956b] transition-colors duration-300"
+                style="font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 400;"
+              >
+                {service.title}
+              </h3>
+              <p class="text-[#6b6b6b] text-sm font-light leading-relaxed">
+                {service.description}
+              </p>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <!-- CTA -->
+    <div class="mt-16 pt-10 border-t border-[#0d0d0d]/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
+      <p class="text-[#0d0d0d] text-lg font-light" style="font-family: 'Cormorant Garamond', serif;">
+        ¿Tienes un proyecto en mente?
+      </p>
+      <a
+        href="https://wa.me/51934864922?text=Hola%2C%20me%20gustar%C3%ADa%20consultar%20sobre%20tus%20servicios."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="bg-[#0d0d0d] hover:bg-[#b5956b] text-white text-xs tracking-[0.25em] uppercase px-10 py-4 transition-colors duration-300"
+      >
+        Hablemos
+      </a>
+    </div>
+
+  </div>
+</section>
